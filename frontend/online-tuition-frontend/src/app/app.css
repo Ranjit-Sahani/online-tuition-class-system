@@ -1,0 +1,176 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container {
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  color: #2563eb;
+  font-size: 25px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-btn {
+  background-color: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.register-btn,
+.get-started-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 60px 7%;
+  background: linear-gradient(120deg, #dbeafe, #eff6ff);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #1e40af;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  color: #475569;
+}
+
+.get-started-btn {
+  padding: 14px 28px;
+  font-size: 16px;
+}
+
+/* Courses Section */
+.courses {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.courses h2,
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.course-card {
+  padding: 30px 20px;
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.course-card h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.course-card p {
+  line-height: 1.6;
+  color: #64748b;
+}
+
+/* About Section */
+.about {
+  padding: 60px 7%;
+  text-align: center;
+  background-color: #f1f5f9;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* Footer */
+footer {
+  padding: 25px;
+  text-align: center;
+  background-color: #1e293b;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+}
